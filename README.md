@@ -1,9 +1,30 @@
-# Future-Dawn
-Future Dawn (nombre provisional si esto llega a mas) es un proyecto sobre un videojuego RPG original creado a partir de coding (Thonny Python). Este proyecto lo planeo trabajar con un equipo dedicado en un futuro cercano, el propósito de esto es aprender y mejorar mi técnica de coding.
+# Proyecto RPG
 
-¿DE QUÉ TRATA?
-Future Dawn va sobre un héroe (o heroína) deberá salvar su propia vida y la de su aldea natal de una enfermedad mortal que acaba con la vitalidad de sus habitantes.
-Un día escucha rumores sobre una reliquia llamada "Joya del atardecer", que tiene el poder de curar cualquier enfermedad, ubicada en la Torre del anochecer, en ese momento tomamos las riendas de nuestro propio destino y la de nuestra aldea al decidir ir por la reliquia milagrosa. ¿Podrá nuestr@ protagonista obtener la cura antes que todos perezcan? 
+Este proyecto forma parte del bloque de "Pensamiento Computacional para Ingeniería", con el objetivo de aplicar los conocimientos adquiridos durante el curso en un proyecto individual.
+A lo largo de las semanas, se realizaron avances progresivos que permitieron pulir el proyecto al máximo posible, incluso incorporando elementos que no se abordaron directamente en clase (como el uso de una librería para generar valores aleatorios).
 
-Este videojuego es un roguelike RPG lineal donde avanzas derrotando criaturas mágicas, monstruos (y mas) en un total de 60 pisos, donde puede pasar de todo durante el viaje, desde un enfrentamiento múltiple en una sala, encontrarte vendedores ambulantes, O TESOROS (o talvez sean trampas).
-Este juego toma de inspiración de juegos como Dragon Quest, Dungeons and Dragons y The Blinding of Isaac.
+En lo personal, me entusiasma poder usar la programación de manera efectiva, aplicando los temas vistos en clase para construir un programa funcional, divertido y bien organizado.
+Espero de corazón que disfruten esta pequeña probadita de un juego que podría crecer aún más. 
+Enjoy gaming! 🎮
+
+### Contexto
+
+Este programa es un simulador de combate RPG (Role-Playing Game) por turnos, donde el jugador debe derrotar a un enemigo de su elección. Cada enemigo tiene una dificultad predefinida que influye en su fuerza y comportamiento.
+Antes de iniciar el combate, el jugador selecciona un kit de batalla que incluye:
+1) Un arma con daño variable
+2) Una cantidad limitada de pociones
+3) Armadura que aumenta el HP base (excepto en el kit 3)
+
+Como en todo juego de rol, el jugador debe tomar decisiones estratégicas para vencer al enemigo, considerando sus recursos y el comportamiento del oponente. El sistema de combate incluye elementos de aleatoriedad que agregan emoción e incertidumbre a cada turno.
+
+Este programa tiene como objetivo entretener (¡o frustrar!) al usuario, desafiándolo a pensar tácticamente y adaptarse a las condiciones del combate.
+
+### Instrucciones
+
+Descargar el arvhivo y correr en terminal con:
+
+    proyecto_rpg.py
+
+o abrir en Thonny y dar boton de play.
+
+Diviertete en este experiencia interactiva, cada decisión cuenta.
